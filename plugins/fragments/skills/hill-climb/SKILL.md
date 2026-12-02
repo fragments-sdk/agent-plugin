@@ -23,7 +23,7 @@ Instruct it to score skeptically as the person would. Keep that same reviewer ac
 
 ## Each round
 
-1. Apply the highest-leverage fixes to a new copy (`frame { from }` with edits, or `frame_stream` for a redraw). Name each round (`"Sign in · round 3"`) so the person can step back.
+1. Apply the highest-leverage fixes to a new copy (`frame { from }` with edits, or `frame` for a redraw). Name each round (`"Sign in · round 3"`) so the person can step back.
 2. Clear the frame's own judge rows before sending to the reviewer: read all rows in one call with `frame_see { set, id, judge: true, all: true }` and fix in place with `frame_edit` (use `all: true` on find/replace edits for repeated patterns). Judge rows are the floor, not the score. Never pass an `unverified` frame as clean; after two retries, mark it `"not checked"` honestly.
 3. Send the reviewer the new pictures and change list for rescoring.
 4. Stop when the target score is met, after 5 rounds, or when two consecutive rounds gain under 0.5 points: state in one line what holds it below target and ask the person.

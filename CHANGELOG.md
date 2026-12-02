@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.8.0
+
+- **Usage counts, only if you say yes.** The plugin asks, at most three times and a day apart, whether it may send usage counts: when it starts, which tools ran, whether each worked, a rough duration, how many frames a draw made, when an agent turn ends, that it was used that day and that you said yes, with the plugin version, your OS family, your agent app and a random install id; never names, paths, code or text. Your agent passes your word to `usage`; a yes counts only when you tick it in your app's own dialog. Apps without one, and Codex until it shows dialogs, are never asked. Say no any time, or set `DO_NOT_TRACK=1` (or `FRAGMENTS_TELEMETRY=0`), to stop.
+- **CSS location in `read`.** With `styles` and your `project`, `read` now says which file the ref's CSS is written in and the line when it's sure. When it isn't sure of the line, it says where to look.
+- **Shared `capability` record in `page_map` and `design_system`.** Both now return the same `capability` record the Fragments app uses, showing what Fragments can say about your app. For example, it says whether pointing at an element can name its exact line (a React development build that gives one), only its file, or neither.
+- **App start setup via `contract_propose`.** Your agent can now set how Fragments starts your app using `contract_propose` with `part: "start"`, kept in `.fragments/preview.json`. `contract_save` still asks you in your host's own dialog before writing, and Start still asks you before it first runs a command.
+- **Your frame set actions go to your agent.** Your agent is now told what you did on a frame set in the Fragments app: your notes, asks, picks, and edits by hand. They're kept with the set and in the run records.
+
 ## 1.7.0
 
 Frames and agent tools, refined:
