@@ -77,7 +77,7 @@ When a turn ends with drift fixed, kept, or still open, you see one line, such a
 
 ### Changing the contract from the terminal
 
-Ask your agent to approve a token, set the components to build with, or add the check to CI. `contract_propose` shows you what would change. `contract_save` asks you in Claude Code's or Codex's own dialog, and writes only if you tick its box and accept. Nothing is committed, and `contract_undo` undoes the last save while its files are unchanged. The dialog covers what Fragments writes; your agent's own edits are your host's to ask about.
+Ask your agent to approve a token, set the components to build with, add the check to CI, or set how Fragments starts your app (`part: "start"`, kept in `.fragments/preview.json`; Start still asks you before it first runs a command). `contract_propose` shows you what would change. `contract_save` asks you in Claude Code's or Codex's own dialog, and writes only if you tick its box and accept. Nothing is committed, and `contract_undo` undoes the last save while its files are unchanged. The dialog covers what Fragments writes; your agent's own edits are your host's to ask about.
 
 ### The check in CI
 
@@ -93,7 +93,7 @@ How the command-line check decides:
 
 ### Frames: mock a screen before you build it
 
-Ask for a layout, every state of a component, or two directions to compare. The agent draws frames (`frame_stream`, `frame`, `frame_from_page`, `frame_from_figma`, `frame_edit`, `frame_see`, `frame_list`, `frame_states`, `frame_remove`) on your project's own components and tokens in your own Chrome, Edge, Brave, or Chromium (headless). It pictures, measures, and judges each, and keeps them outside your project in `~/.fragments/frames/`. Where your host shows MCP Apps, the set opens on a canvas in the chat (`frames_start`, `frames_show`, `frames_pick`) and **Use** hands the pick to your agent. With the Fragments app open, `frame_use` turns the picked frame into real code as one change with Undo.
+Ask for a layout, every state of a component, or two directions to compare. The agent draws frames (`frame`, `frame_stream`, `frame_from_page`, `frame_from_figma`, `frame_edit`, `frame_see`, `frame_list`, `frame_states`, `frame_remove`) on your project's own components and tokens in your own Chrome, Edge, Brave, or Chromium (headless). It pictures, measures, and judges each, and keeps them outside your project in `~/.fragments/frames/`. Where your host shows MCP Apps, the set opens on a canvas in the chat (`frames_start`, `frames_show`, `frames_pick`) and **Use** hands the pick to your agent. With the Fragments app open, `frame_use` turns the picked frame into real code as one change with Undo.
 
 - **`pictures: "medium"`** returns up to 720 px wide previews, readable for desktop frames without full-size PNG weight (`small` is 320 px, `full` is full resolution, `none` is text only).
 - **`frame_edit` with `all: true`** replaces every matching occurrence in one find/replace edit, without switching to byte offsets.
@@ -117,7 +117,7 @@ With the Fragments app open on your project, `see` pictures its pages (at the wi
 
 ### Headless browser (`open`, `read`, `act`, `set`, `save_test`)
 
-Open, read, and drive pages in your local headless Chrome, Edge, Brave, or Chromium with no Fragments app required. `open` returns controls with refs (`e1`, `e2`), `read` inspects the page or a ref, `act` runs click/fill/select/press/upload/drag steps and reports console errors and failed requests, `set` sets viewport, theme, reduced motion, locale, timezone, clock, geolocation, or network throttling, and `save_test` writes the run as a Playwright test in your project. Passwords typed on localhost are masked in tool results.
+Open, read, and drive pages in your local headless Chrome, Edge, Brave, or Chromium with no Fragments app required. `open` returns controls with refs (`e1`, `e2`), `read` inspects the page or a ref (with `styles` and your `project`, where the ref's CSS is written: each rule's file and line, or where to look when the line is not sure; a sure line is the matched rule that sets a plain colour, ground, font size or weight, not proof of every effect on what is drawn), `act` runs click/fill/select/press/upload/drag steps and reports console errors and failed requests, `set` sets viewport, theme, reduced motion, locale, timezone, clock, geolocation, or network throttling, and `save_test` writes the run as a Playwright test in your project. Passwords typed on localhost are masked in tool results.
 
 ### Hosted review links (`link_publish`, `link_revise`, `link_review`, `link_reply`, `link_resolve`, `link_progress`, `link_list`, `link_manage`)
 
@@ -130,6 +130,7 @@ With the Fragments app open, `record_start` and `record_stop` record the app win
 ### Your app's pages (`page_map`)
 
 - **List them from source.** `page_map` reads the routes from your code with no app and no server, and says what source alone cannot know.
+- **What Fragments can say about your app.** `page_map` and `design_system` both return the same `capability` record that the Fragments app uses. `line` is `exact` when pointing can name the element's line (a React development build that gives one), `file` for Vue, Svelte and Astro (no exact line; the component's file when the page gives it), or `none`. Either way the agent gets the element and where its CSS is written. `components` is `read` (React) or `none`. `share` is `build` when Share tries a static build (it sends pictures if the build cannot be made), or `pictures`. A workspace root has no record of its own: pass one of its apps as `app`.
 - **Find missing page examples.** Ask your agent to use `discover-pages` to investigate dynamic routes from source and available browser evidence. Inside Fragments, its page tools can register one real example per pattern. A standalone plugin session reports verified candidates and unmet prerequisites, without registering examples or claiming screenshot coverage. Your app's source and data stay unchanged.
 
 ## Which tools need the Fragments app
@@ -164,7 +165,7 @@ The local Claude Code/Codex plugin installation does not also register a hosted 
 
 ## What it reads, writes, and sends
 
-- **Reads** your project's source, on your machine. **The plugin sends nothing off your machine and fetches nothing:** it makes no network calls, and it never downloads code or updates; updates come through your host's plugin update. What it tells your agent joins the agent's conversation, like any tool result. Four things can reach past it, and each only when you or your agent ask for it:
+- **Reads** your project's source, on your machine. **The plugin fetches nothing:** it never downloads code or updates; updates come through your host's plugin update. Its one network call of its own is the usage counts, and only after you say yes to its question (see the README's Privacy section): when it starts, which tools ran, whether each worked, a rough duration, how many frames a draw made, when an agent turn ends, that it was used that day and that you said yes, with the plugin version, your OS family, your agent app and a random install id; never names, paths, code or text. A yes counts only when you tick it in your app's own dialog; apps without one, and Codex until it shows dialogs, are never asked. A no sends nothing; say no any time, or set `DO_NOT_TRACK=1` (or `FRAGMENTS_TELEMETRY=0`), to stop. What it tells your agent joins the agent's conversation, like any tool result. Four things can reach past it, and each only when you or your agent ask for it:
   - `judge`, given an ask, has the Fragments app judge it with Claude on the account you already use there, so the ask and the words on the pictured page go to Claude, as they do in the app. `take` and `frame_use` have the app's agent build code, as it does in the app.
   - `link_publish`, `link_revise`, `link_reply`, `link_resolve`, `link_progress`, `link_list`, and `link_manage` talk to the open Fragments app, which publishes or updates links using your sign-in there.
   - `frame_from_page`, `open`, `read`, `act`, and `set` open the address they are given in the headless browser: normally your dev server on `localhost`. That page loads what it would load in your own browser.
@@ -177,7 +178,7 @@ It keeps its working files in one folder: in Claude Code, `~/.claude/plugins/dat
 
 - **Earlier contents of the files a turn changes,** so Fragments can tell what the turn added. Cleared when the turn ends.
 - **A git copy of your project's source** (`shadow`): the files it checks, copied the first time in a turn that the agent runs a shell command that could write, so Fragments can see what the command changed. Older versions of changed files go after an hour; the copy stays until you delete the folder.
-- **Run records** (`sessions`): which files each turn changed, and how long each check took. Kept 7 days.
+- **Run records** (`sessions`): which files each turn changed, how long each check took, and which of your acts on a frame set the agent has been told (`heard.json`). Kept 7 days.
 - **A compile cache** (`compile-cache`), so the checker starts faster.
 - **Receipts** (`receipts`): one Markdown file per turn that had drift, with the agent's own words on any it kept. Kept 30 days.
 - **Undo records** (`changes`, `contract`): the files a contract change wrote, before and after. Deleted after 7 days, at the next save or the next turn that ends with Fragments' hooks on.
@@ -185,7 +186,7 @@ It keeps its working files in one folder: in Claude Code, `~/.claude/plugins/dat
 Outside that folder, and outside your project:
 
 - **Pictures** from `see` and `judge`, in `~/.fragments/runs`: each page's first and latest picture and what the app read on it, by run. The newest 20 runs of each project are kept, and a run keeps at most 200 pages and widths.
-- **Frames**, in `~/.fragments/frames/`, a folder per project: each set's sources, pictures, and verdicts, until you remove them. A frame you remove is kept 30 days, then deleted.
+- **Frames**, in `~/.fragments/frames/`, a folder per project: each set's sources, pictures, verdicts, and what you did on it (notes, asks, picks, edits by hand), until you remove them. A frame you remove is kept 30 days, then deleted.
 - **Recordings**, in `~/.fragments/recordings/`, a folder per project: pictures, `times.jsonl`, `marks.json`, and `film.mp4`, until you delete them.
 
 **Size:** about 27 MB for a repository of 3,800 source files over a week of use. Almost all of it is the git copy.

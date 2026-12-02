@@ -1,23 +1,23 @@
 {
   "schema": "fragments-local-plugin/1",
   "name": "fragments",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "package": "@usefragments/check",
   "packageVersion": "0.1.0",
-  "engineBuild": "3424765902c87befcd183666b8b91eda10834699606d1f4380c49564611f6be7",
-  "packageBuildSha256": "46ccda73610dba518da2a35e6c9fddd6b550fc839f3543933971394f10525124",
-  "generatorSha256": "604c6788acccdb778b9b705e71a998ccb5b9fa2951a28cd4af1ee97ae27798d2",
-  "contentHash": "a0673c26c030be2fec84af7f19a21defb175378c974ea71a2e668d7cb29582b0",
+  "engineBuild": "cb261a6bf4b4f28bf2faf713d0e11bf1ee62245928e73b7fa8071ad62a296a1a",
+  "packageBuildSha256": "f254cc82b5371569752889c93b965795dcabc51c11e8393032321313e02cbff8",
+  "generatorSha256": "d855ee66eb6b60f5781d6445369bba8a8667285c58374192039ab72e7068ee03",
+  "contentHash": "88b3e21351750bcd0ebc9d82b32f1086cae7c5edacccd12201ecdcbc323ce097",
   "files": {
-    ".codex-plugin/plugin.json": "43e28a9025d46e9dba24884e6d8cb957e41e40d9571e8c9cc9d35a49542f9373",
+    ".codex-plugin/plugin.json": "9430ae6b98c05b1da6f1bea1e4bda7db59937a10fc6c1497c6cdcdaaeb42103b",
     "LICENSE": "54317b9152e35b682d1c953a375d0a2c84ff7531740c6a5fdb4e6c7ac4bd183f",
     "README.md": "38adac41b3c71b368f3000452fa18bf93e96370c43547338442e5d2f5280dec0",
     "THIRD_PARTY_NOTICES.txt": "6e555fc99f3d1e208d38bb001550caee638152afd2e336732105d3a9617e6faf",
     "assets/icon.svg": "7480426ad5f16bccaf9248c2e84f8c9ee388dc0f6a20d1f93b4a50a10e76a82a",
     "assets/logo.png": "03e5db8cef7ee18db4037f1073960432320c499d65ea255b9686496786a66fb0",
     "skills/check-react-ui/SKILL.md": "e815d02192895e4f576e18fb2d6d04ec50940b218a1517f2332dafbde8a155b0",
-    "skills/check-react-ui/scripts/BUILD.json": "46ccda73610dba518da2a35e6c9fddd6b550fc839f3543933971394f10525124",
-    "skills/check-react-ui/scripts/cli.cjs": "d2a20bc215fa97c9fe7f9ccf10e0b1aa6ebe8365700414c760a3ddef483623ca",
+    "skills/check-react-ui/scripts/BUILD.json": "f254cc82b5371569752889c93b965795dcabc51c11e8393032321313e02cbff8",
+    "skills/check-react-ui/scripts/cli.cjs": "acc00eb6c212365de0bd37d323a48bca0cb13480fe0441ea697060ad84a1426e",
     "skills/check-react-ui/scripts/typescript.cjs": "f3cf3676de34d368ac61736a72809bad5345cf7b983659346098d1b0be9848ee"
   }
 }

@@ -5,7 +5,7 @@ description: Try 2 to 3 directions of a UI change in the running Fragments app b
 
 Use `take` when a UI change has more than one strong direction (layout, flow, hierarchy, control). Start with 2 to 3 directions, never one. For changes with one clear answer (typos, contract colour fixes, bugs), edit directly.
 
-Draw directions as frames first (`make-frames`: `frame_from_page` for Today, then `frame_stream` per direction). Frames first; take is only for what a frame cannot show: data loaded or saved, a submit, routing or a flow across pages, a sign-in or live data, or a page frame_from_page answers "Picture only; no frame". Say why in one line when you take.
+Draw directions as frames first (`make-frames`: `frame_from_page` for Today, then the directions in one `frame` call). Frames first; take is only for what a frame cannot show: data loaded or saved, a submit, routing or a flow across pages, a sign-in or live data, or a page frame_from_page answers "Picture only; no frame". Say why in one line when you take.
 
 ## Define distinct axes
 
