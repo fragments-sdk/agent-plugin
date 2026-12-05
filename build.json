@@ -3,21 +3,21 @@
   "public": true,
   "package": "@usefragments/check",
   "version": "0.1.0",
-  "engineBuild": "cb261a6bf4b4f28bf2faf713d0e11bf1ee62245928e73b7fa8071ad62a296a1a",
-  "pluginVersion": "1.8.0",
+  "engineBuild": "9e50d41cce31284784008cd2d7c452c45ec16c9fcd0984213257cde5dd09ea2f",
+  "pluginVersion": "1.9.0",
   "marketplace": "fragments",
   "plugin": "fragments",
-  "packageBuildSha256": "f254cc82b5371569752889c93b965795dcabc51c11e8393032321313e02cbff8",
-  "contentHash": "88b3e21351750bcd0ebc9d82b32f1086cae7c5edacccd12201ecdcbc323ce097",
+  "packageBuildSha256": "eb3b250ca544af11b79fd40ec009e8f20cffba2b472d9addd949cc94160a13fe",
+  "contentHash": "769786061a62e7dfd1b5adc5d435273dc4af8839127b1a70885721fee0b9e76c",
   "receipts": {
-    "plugins/fragments": "87b3714d82f4075a6669e00d45fb6489e253da2b2373263dc568475cdb5e2967",
-    "stores/claude/fragments": "72c526d56c8feea142437dbee334a50c7ea25a7f22d29c7a9ebe55af7ca6b551",
-    "stores/openai/fragments": "76d50f89feb70fe8ff6f24c6249a05595c9f4291179ad3da35468a33900350dd"
+    "plugins/fragments": "dee4643ecbc65b2af1e986085962f4a8c802e6ce7b9b645a6dfc998184cdc5ea",
+    "stores/claude/fragments": "46ecc40f3c681a0085e06b141210f73f6ec291d5f1c5d8dfd58f2e8a3dbc92df",
+    "stores/openai/fragments": "7a2811baa5d800f783d9ee1487dbbe3ffbbaac185aa2ed6312095fc64942e651"
   },
   "artifacts": {
     "cli.cjs": {
-      "bytes": 4501254,
-      "sha256": "acc00eb6c212365de0bd37d323a48bca0cb13480fe0441ea697060ad84a1426e"
+      "bytes": 3711954,
+      "sha256": "a47994584931d956474e97a034d6c6b14b7871ffd6fa14f2228e28c5e60c4400"
     },
     "typescript.cjs": {
       "bytes": 3534003,
@@ -28,8 +28,8 @@
       "sha256": "61bd687f926fcc9d505060a68fadb626114774d2dd3c74980829eb5e3f0928c3"
     },
     "drift.cjs": {
-      "bytes": 4045797,
-      "sha256": "a6626b683b35cfb2ecd29d13b1377ff80537f7289804f4f63e43816f0aeef81b"
+      "bytes": 4047087,
+      "sha256": "9624017396576453b9144453a44e26d135c473d6521ce72861a73f63d9bee92a"
     }
   },
   "folders": {

@@ -1,6 +1,6 @@
 {
   "name": "fragments",
-  "version": "1.8.0",
+  "version": "1.9.0",
   "description": "Your coding agent checks UI against your project’s design system as it writes, with advisory findings unless you choose a strict contract.",
   "author": {
     "name": "Fragments",
@@ -30,7 +30,7 @@
       "Read",
       "Write"
     ],
-    "brandColor": "#3D5AE8",
+    "brandColor": "#4C5CF2",
     "websiteURL": "https://usefragments.com",
     "privacyPolicyURL": "https://usefragments.com/privacy",
     "termsOfServiceURL": "https://usefragments.com/terms",
