@@ -1100,28 +1100,14 @@ WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
 ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
 OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 
-Fragments Sans 0.2 (OFL-1.1)
---- COPYRIGHT.txt ---
-Fragments Sans 0.2
-
-Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)
-Copyright (c) 2026 Fragments contributors, for the Fragments Sans modifications.
-
-Fragments Sans is a modified version of Inter 4.1, built from Inter's Glyphs
-source (https://github.com/rsms/inter/tree/v4.1) with a documented set of
-outline changes. The original authors do not endorse this derivative. The
-reserved font name "Inter" is not used by any installable name in this family.
-
-This font development package, including derivative font binaries, design/build
-source, tests, documentation, and specimen, is distributed under the SIL Open
-Font License, Version 1.1. See OFL.txt for the complete license text.
-
---- OFL.txt ---
-Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)
+Instrument Sans 1.0 (OFL-1.1)
+--- InstrumentSans-OFL.txt ---
+Copyright 2022 The Instrument Sans Project Authors (https://github.com/Instrument/instrument-sans)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
-http://scripts.sil.org/OFL
+https://scripts.sil.org/OFL
+
 
 -----------------------------------------------------------
 SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
@@ -1136,7 +1122,7 @@ with others.
 
 The OFL allows the licensed fonts to be used, studied, modified and
 redistributed freely as long as they are not sold by themselves. The
-fonts, including any derivative works, can be bundled, embedded,
+fonts, including any derivative works, can be bundled, embedded, 
 redistributed and/or sold with any software provided that any reserved
 names are not used by derivative works. The fonts and derivatives,
 however, cannot be released under any other type of license. The
@@ -1162,7 +1148,7 @@ new environment.
 "Author" refers to any designer, engineer, programmer, technical
 writer or other person who contributed to the Font Software.
 
-PERMISSION AND CONDITIONS
+PERMISSION & CONDITIONS
 Permission is hereby granted, free of charge, to any person obtaining
 a copy of the Font Software, to use, study, copy, merge, embed, modify,
 redistribute, and sell modified and unmodified copies of the Font

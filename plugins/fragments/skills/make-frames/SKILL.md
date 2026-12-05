@@ -7,6 +7,8 @@ Frames are quick, real mocks: JSX on the project's own components (or plain HTML
 
 ## The round
 
+No `frames_start` in your tools means this host has no canvas, and nothing is missing: skip step 1, and pass `ask` (with `route` and `theme`) to your first `frame`, which starts the set; pass the `set` it names to every later call.
+
 1. `frames_start { ask, project }`, where the host has it: one canvas for the round; pass its `set` to every draw.
 2. `design_system { project }` (unqueried calls return a compact summary; pass `query` for specific components, token kinds, or icons): the components, icons, and tokens a frame may name.
 3. Draw: when the page or part exists, `frame_from_page` first; then every direction in one `frame` call, one frame each; `frame_stream` only while a canvas is open. Pass `pictures: "medium"` on `frame`, `frame_edit`, and `frame_from_page` (never `frame_stream`) on desktop frames for readable 720 px previews.
@@ -25,6 +27,7 @@ Each answer's `Next:` names the call to make. To the person, relay only its "Tel
 - Once frames are judged, when the host has no canvas or the person wants one offline file to keep or send: `frame_page { set }`, then report the saved file path. It opens nothing and sends nothing.
 - No project yet: call `design_system` and `frame` without `project`. They draw on Fragments' starter kit (kept under `~/.fragments/starter`). Tell the person it is a starter, not their design system. `frame_use` needs their own project; `frame_export` hands a frame on as it is.
 - Whole long pages (landing pages): pass width and full height up to 16000. Past 1600 tall (1500 at phone width), `vh` measures one screen (900 px; 844 px on phone), so a `100vh` hero stays one screen. Inspect a screen at a time with `frame_see` and `region`; `{ "scroll": "prices" }` in `play` pictures that scrolled position (a picture, not a verdict).
+- Mark a drawn product scene (an app window pictured in a page) with `data-scene`: the judge leaves its type out of the page's type scale and reads its actions as their own.
 - External reference to draw beside: `frame_from_page { url, reference: true }`. Captured whole and kept in the set, never judged, picked, used, shared, or exported. Draw your own beside it; never copy it whole.
 - A Figma file to draw beside: `frame_from_figma { fig }` with the whole path of the `.fig` the person saved (Figma: File → Save local copy…); `list: true` names its pages and frames first. A file outside the project is read once the person says yes in their host's dialog. Each frame lands as a reference, drawn as Figma has it, read on this computer. To build from one, read it with `frame_see`, then draw it on the project's components with `frame`; the reference stays beside it to compare.
 - Export to another design tool: `frame_export { set, id }` writes flex-only inline HTML and a PNG beside the frame and returns both paths. Hand the HTML on yourself; it is the frame as drawn, not production code.
@@ -36,6 +39,7 @@ The person never sees a canvas you open. Their chat calls `frames_start` and pas
 ## Draw
 
 - **Start from the real thing.** When the page or part exists, `frame_from_page` makes its base. A small change copies it with frame (from + edits), so the rest stays the real thing; a new direction is drawn beside it with frame, never copied from it.
+- **A token change on a captured page** goes in as a custom property set inline on the page's top element, a `style` edit such as `{ selector: "html", style: "--accent: #0a7" }`; if the page sets that token lower (a theme class on body or a shell), set it on that element instead. The page's rules sit behind its own classes, so the token is not in the source to replace.
 - **Directions** (2 to 4 ways to answer one ask): capture Today, then draw each as step 3 says. For a new page, pass `route` and `fresh: true` where the set starts so `frame_use` builds it there.
 - `take` only for what a frame cannot show (see `take`).
 - **Draw only what was asked.** If it is unclear whether "the top bar" means the bar alone or the screen with it, draw the bar alone and a second frame named "In place".

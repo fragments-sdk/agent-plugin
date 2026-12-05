@@ -1,6 +1,6 @@
 {
   "name": "fragments",
-  "version": "1.8.0",
+  "version": "1.9.0",
   "description": "Your coding agent checks React UI against your project’s own design system when you ask, on your computer. It reads your files and writes nothing.",
   "author": {
     "name": "Fragments",
@@ -27,7 +27,7 @@
     "capabilities": [
       "Read"
     ],
-    "brandColor": "#3D5AE8",
+    "brandColor": "#4C5CF2",
     "websiteURL": "https://usefragments.com",
     "supportURL": "https://github.com/fragments-sdk/agent-plugin/issues",
     "privacyPolicyURL": "https://usefragments.com/privacy",

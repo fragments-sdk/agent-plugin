@@ -2,7 +2,7 @@
   "schema": "fragments-check-build/1",
   "name": "@usefragments/check",
   "version": "0.1.0",
-  "engineBuild": "cb261a6bf4b4f28bf2faf713d0e11bf1ee62245928e73b7fa8071ad62a296a1a",
+  "engineBuild": "9e50d41cce31284784008cd2d7c452c45ec16c9fcd0984213257cde5dd09ea2f",
   "typescript": "5.7.3",
   "mcpSdk": "1.32.1",
   "buildTools": {
@@ -26,13 +26,13 @@
   "artifacts": {
     "LICENSE": "54317b9152e35b682d1c953a375d0a2c84ff7531740c6a5fdb4e6c7ac4bd183f",
     "README.md": "027bb24fd285d9cab97c3d3b1488b6bf4b449b97068259f7d4794cb463c4981e",
-    "dist/THIRD_PARTY_NOTICES.txt": "6e555fc99f3d1e208d38bb001550caee638152afd2e336732105d3a9617e6faf",
+    "dist/THIRD_PARTY_NOTICES.txt": "52b83f815719176f5df8ffe8433da463f493a5e748935807d6ff12e72bb2321c",
     "dist/camera.cjs": "61bd687f926fcc9d505060a68fadb626114774d2dd3c74980829eb5e3f0928c3",
     "dist/canary-font.LICENSE": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
     "dist/canary.woff2": "3ef9f256750f0126d91e40ac3d940aae61454d05ce7598e84912971bf4adf2e3",
-    "dist/cli.cjs": "acc00eb6c212365de0bd37d323a48bca0cb13480fe0441ea697060ad84a1426e",
-    "dist/drift.cjs": "a6626b683b35cfb2ecd29d13b1377ff80537f7289804f4f63e43816f0aeef81b",
-    "dist/index.cjs": "9d5171384c2ff7f01cf67b07b9a4b13f9f388944e5f78a0782dee8d1d917d6ec",
+    "dist/cli.cjs": "a47994584931d956474e97a034d6c6b14b7871ffd6fa14f2228e28c5e60c4400",
+    "dist/drift.cjs": "9624017396576453b9144453a44e26d135c473d6521ce72861a73f63d9bee92a",
+    "dist/index.cjs": "30c4e7a9b4aaa1f75d91f4d681716129f81e5268b29c482109758f0554efcba9",
     "dist/typescript.cjs": "f3cf3676de34d368ac61736a72809bad5345cf7b983659346098d1b0be9848ee",
     "package.json": "c43a70e7db4533ce708974ca0989844ea416e68e4e0575110194c3c06003217e"
   },
@@ -41,12 +41,12 @@
   ],
   "bundles": {
     "index.cjs": {
-      "bytes": 4032533,
-      "sha256": "9d5171384c2ff7f01cf67b07b9a4b13f9f388944e5f78a0782dee8d1d917d6ec"
+      "bytes": 4033823,
+      "sha256": "30c4e7a9b4aaa1f75d91f4d681716129f81e5268b29c482109758f0554efcba9"
     },
     "cli.cjs": {
-      "bytes": 4501254,
-      "sha256": "acc00eb6c212365de0bd37d323a48bca0cb13480fe0441ea697060ad84a1426e"
+      "bytes": 3711954,
+      "sha256": "a47994584931d956474e97a034d6c6b14b7871ffd6fa14f2228e28c5e60c4400"
     },
     "typescript.cjs": {
       "bytes": 3534003,
@@ -57,8 +57,8 @@
       "sha256": "61bd687f926fcc9d505060a68fadb626114774d2dd3c74980829eb5e3f0928c3"
     },
     "drift.cjs": {
-      "bytes": 4045797,
-      "sha256": "a6626b683b35cfb2ecd29d13b1377ff80537f7289804f4f63e43816f0aeef81b"
+      "bytes": 4047087,
+      "sha256": "9624017396576453b9144453a44e26d135c473d6521ce72861a73f63d9bee92a"
     }
   },
   "packages": [
@@ -203,19 +203,15 @@
       "license": "ISC"
     },
     {
-      "name": "Fragments Sans",
-      "version": "0.2",
+      "name": "Instrument Sans",
+      "version": "1.0",
       "license": "OFL-1.1"
     }
   ],
   "sources": [
     {
-      "file": "brand/rebrand-7oct/fonts/OFL.txt",
-      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a"
-    },
-    {
       "file": "integrations/local-plugin/ui/ContractPolicy.module.scss",
-      "sha256": "73c5f6817479524345ab667ffb7b541da691766de1aff42060e6930c176549b8"
+      "sha256": "623cee9f24f35d559a8b36d0d5bc59b118981e4bb7c1193cf49f1e5d135fe732"
     },
     {
       "file": "integrations/local-plugin/ui/ContractPolicy.tsx",
@@ -231,7 +227,7 @@
     },
     {
       "file": "integrations/local-plugin/ui/bridge.ts",
-      "sha256": "f1f5a856cc65211b016c73e431d6d540873904d0ff493b8d5bb3cd46295080db"
+      "sha256": "970ed491ddbc3a96e9b6fcd883bcbe0fcebac51d308fbe3f2380ee09efcac691"
     },
     {
       "file": "integrations/local-plugin/ui/data.ts",
@@ -239,7 +235,7 @@
     },
     {
       "file": "integrations/local-plugin/ui/density.scss",
-      "sha256": "84876846781ad24b0845373cf31b9c712d90314d2edf6a141c6bfcd41d5ab3fa"
+      "sha256": "f8afe785ce51ac28fc8f0aeb41951eb0b9b95e4265ba96a167058dfcac4acd20"
     },
     {
       "file": "integrations/local-plugin/ui/diff.ts",
@@ -251,7 +247,7 @@
     },
     {
       "file": "integrations/local-plugin/ui/frames/canvas.module.scss",
-      "sha256": "34d55d1aff2da4a2d15864b9cc7467b7ee61d125986a90c7048d011b50321fb9"
+      "sha256": "6a7babacfd82664adcea2a0dc17078b3e0391cbe614d5659a333a888a64bc161"
     },
     {
       "file": "integrations/local-plugin/ui/frames/feed.ts",
@@ -259,11 +255,11 @@
     },
     {
       "file": "integrations/local-plugin/ui/frames/main.tsx",
-      "sha256": "177627dc9f1c9e951ae517f295156718635fcc7b42fd1c6b317df26acc9bc520"
+      "sha256": "6e1e0c6c3e67efb8dbf7f5f360fd35c7454348bf08ee10536d09da0ef2e0f380"
     },
     {
       "file": "integrations/local-plugin/ui/frames/selection.module.scss",
-      "sha256": "2b51dd5269e5b61a56717ec1b78f1ecca5624ab59bf1049e2e3c34672cd6a294"
+      "sha256": "f602a513805c7cc0211b58f718afdcaa3c56c78017dbd95e76ae4c74c4a2a6ff"
     },
     {
       "file": "integrations/local-plugin/ui/frames/theme.scss",
@@ -271,7 +267,7 @@
     },
     {
       "file": "integrations/local-plugin/ui/main.tsx",
-      "sha256": "9104eab4937b0fb05fae8c6a2b33a1966234756b4dfe093839e1cea30a9dc1c8"
+      "sha256": "8660536b7b99b63db805acc7cc88a0bab96e72c679ef5802d6d9999f74f8eac0"
     },
     {
       "file": "integrations/local-plugin/ui/result.ts",
@@ -279,11 +275,11 @@
     },
     {
       "file": "integrations/local-plugin/ui/review.module.scss",
-      "sha256": "4587776bcfa1d3f0165c28763d6cd8ddae4cd9787eb87aa19432b1e75a7d7a40"
+      "sha256": "74d4e9b1c0fd9a99afc0bcd0fe7ae6264c9d471c81464512e2aff115255298cf"
     },
     {
       "file": "integrations/local-plugin/ui/theme.scss",
-      "sha256": "9dd6798d3ba7d6b8b3aa14b2874bfcec1579725ce9ac4afd8387e4fb38467904"
+      "sha256": "fca7301a0ad195457f2e365d781ccf8310992851b3599018c8bb02d43222faae"
     },
     {
       "file": "integrations/local-plugin/ui/tokens.ts",
@@ -314,12 +310,12 @@
       "sha256": "2bbf52809b45fd7919b94cac2ba83bf51207f8fde6f679dcc0f26a2d2041da8b"
     },
     {
-      "file": "public/fonts/COPYRIGHT.txt",
-      "sha256": "b1088101b84e890fee576df83036febfd23cbe5f0b3246b72f688ddfb85b8fa2"
+      "file": "public/fonts/InstrumentSans-Latin-wght.woff2",
+      "sha256": "2ee17598a98d8a59e4df8152d015bec9ab8e4d5672cc0ab42bef806b568e3971"
     },
     {
-      "file": "public/fonts/FragmentsSans.woff2",
-      "sha256": "7e5f203e960fb5011bee8c21142f6b6c610e933ee227c06565ef3cd77df34c66"
+      "file": "public/fonts/InstrumentSans-OFL.txt",
+      "sha256": "9e27a72ed30eb49a08678f6a5d6ed98ec7ba5368f541637ee0683ec9134ef966"
     },
     {
       "file": "runtime/accepted-read.ts",
@@ -339,7 +335,7 @@
     },
     {
       "file": "runtime/bindings.ts",
-      "sha256": "ed54bb1ddf6329856eaf0ecb8590656bc78cf99c5de813eb30c240487de8c198"
+      "sha256": "b6ef67404122ab4fe3b7cd8bbf12c541fda372310e0cc57136f3621ddfe9035f"
     },
     {
       "file": "runtime/breakpoints.ts",
@@ -347,7 +343,7 @@
     },
     {
       "file": "runtime/browser/act.ts",
-      "sha256": "9f588ebb794798b8ca21d918d6335cf9a9ffc6d0b3fbdbaac5809551bb6b2b6c"
+      "sha256": "6edb7c9ac330239f8a423d918d99a3e56bd5a7992d185fb2b430131e2470fb64"
     },
     {
       "file": "runtime/browser/call.ts",
@@ -355,7 +351,7 @@
     },
     {
       "file": "runtime/browser/collect.ts",
-      "sha256": "3c0707458d72cc2069946ba6b20b0c036890e3cf89dc87990dd538a735194b89"
+      "sha256": "baee78856b15ceed091b6bd2391d09be6d7f343d2a149cabeaa86de0a709ae0e"
     },
     {
       "file": "runtime/browser/conditions.ts",
@@ -371,7 +367,7 @@
     },
     {
       "file": "runtime/browser/record.ts",
-      "sha256": "e343954dd888a9bb0bacf9a3caec14be5f06e35edfa817111f38d2e1bb0191fb"
+      "sha256": "ceb35203d0fa76f67d33f45b00bb56f2ee12494830bf2e211901a1c8dabebf54"
     },
     {
       "file": "runtime/browser/save-test.ts",
@@ -379,7 +375,7 @@
     },
     {
       "file": "runtime/browser/snapshot.ts",
-      "sha256": "0154a0a8e29991396ae47d3f853b256dea156f0dd7686767326d7dfed6217a56"
+      "sha256": "3fc29e32506966262ab8a68ba8047e653f63cdc190fe67875707d36d9cbdcc16"
     },
     {
       "file": "runtime/browser/style-record.ts",
@@ -431,7 +427,7 @@
     },
     {
       "file": "runtime/config.ts",
-      "sha256": "8e003cf48673de364480914780c7ce9ef03c96a62a6e9b75ca02d887fe978af5"
+      "sha256": "a0b2f6dcff9ce0c6c3ebbaf2542bd17fb89c655cae18978a8c5ab2fb0dedd1c0"
     },
     {
       "file": "runtime/contract-change.ts",
@@ -503,7 +499,7 @@
     },
     {
       "file": "runtime/detail-audit.ts",
-      "sha256": "953e0907970c3d5f8f03c8e07e29a1993bd0d0c4a847fd3a1a126a9c9cca1210"
+      "sha256": "a2589c2a445a253bdb02656672a11f4dc5438b7a2feb99dbb45c4a752649f84e"
     },
     {
       "file": "runtime/diff.ts",
@@ -519,7 +515,7 @@
     },
     {
       "file": "runtime/door.ts",
-      "sha256": "b4b2c8843578f5cf1718b6d35239e356e510a8b5fb144c71ab736a920d80c2cf"
+      "sha256": "188dcc3be3093cdffd75c6f308ddc6b4f01ba760f05f7bb31890d69619c51a2b"
     },
     {
       "file": "runtime/drift-cli-explain.ts",
@@ -531,15 +527,15 @@
     },
     {
       "file": "runtime/drift-mcp-browser.ts",
-      "sha256": "e212c8a3208611c935bf1d59064a0bab9811b7e7c41e36ac730786e83a2bbda5"
+      "sha256": "7d5a026a0d30b8d95822079d4578ef8a5ef0682b7ad7932e55d5fa8679037577"
     },
     {
       "file": "runtime/drift-mcp-frames.ts",
-      "sha256": "123bf9aec9b6565dd3053dfc24785eb0a189b45946b56bd3fce6061c2bb8334e"
+      "sha256": "c61a268d180da9fa7137eb3aedee4b1b598c6e9066efac385cc5cd1c347b3c83"
     },
     {
       "file": "runtime/drift-mcp-links.ts",
-      "sha256": "9743512e0331a2ebeacd998aee1a4f53363565bb1b862b440365f28ea67f2271"
+      "sha256": "0d71f1aa5007f4aadfb452cd7eb8bb5839ce720c2baa75a6467e5eadb5f6ef6e"
     },
     {
       "file": "runtime/drift-mcp-matrix.ts",
@@ -551,7 +547,7 @@
     },
     {
       "file": "runtime/drift-mcp-paths.ts",
-      "sha256": "289515a632057affb5f2aa712ac873973014f20f0e2a1eadba10c20c499343b2"
+      "sha256": "faa8d82cd5c477422da4b792b22bfc3ae1dbde7f7d15d666c5fcb53bb33cd36e"
     },
     {
       "file": "runtime/drift-mcp-plugin.ts",
@@ -563,7 +559,7 @@
     },
     {
       "file": "runtime/drift-mcp-record.ts",
-      "sha256": "aa466e717e8d988f4cb19c62d26181a70e9f0189e6dc223e1f05cb47ef50d181"
+      "sha256": "763a07f2df20c46659207b94e2a68d2dc00486124178dc9aca761a435f6f1657"
     },
     {
       "file": "runtime/drift-mcp-scopes.ts",
@@ -571,11 +567,11 @@
     },
     {
       "file": "runtime/drift-mcp-see.ts",
-      "sha256": "ccb2fcb85afd4e925f95a13ae547a2bd4bf2ea1cd43219e7a376d4cab4ca9fc9"
+      "sha256": "61279f3230b59580188f969aa80592ad599cb95c92619a482d98a28a69f57ade"
     },
     {
       "file": "runtime/drift-mcp-takes.ts",
-      "sha256": "f3003293d52870068965dd6d702862624de80a396e07462002491db28b59e028"
+      "sha256": "4f31acbc836a61ee385fd0b0b8e1f78f76703ca6787a6c6d24f2a5df957fb0db"
     },
     {
       "file": "runtime/drift-mcp-tools.ts",
@@ -591,7 +587,7 @@
     },
     {
       "file": "runtime/drift-mcp.ts",
-      "sha256": "deeb0afea9471ad63eeeb57134a72e68abe8a75fdebeeb82eda1c8aa60589a1d"
+      "sha256": "a3a054afe0ec0595b8b535ef5df58111f3fc3cb6fcd3d8444029c8f0336fb71c"
     },
     {
       "file": "runtime/drift-since.ts",
@@ -615,7 +611,7 @@
     },
     {
       "file": "runtime/frames-pack.ts",
-      "sha256": "37b654906dc35f97e9ee45c1e78ef8a94343a48e20d791db63458367ca1a20c8"
+      "sha256": "9619f805f2e4668966fb115c5cb7780ce4567a480504c9d931762a28023d4d21"
     },
     {
       "file": "runtime/frames/behave.ts",
@@ -626,16 +622,20 @@
       "sha256": "03592c5283851dcfc008914cfd7b1e1348ee6a55ff514e38031c48c461235695"
     },
     {
+      "file": "runtime/frames/breaks.ts",
+      "sha256": "e87e6c74fc668fcf606fc52373a9076e977c786cdfdc81f9dbf541f860b458ca"
+    },
+    {
       "file": "runtime/frames/capture.ts",
       "sha256": "a35edcbcf00d20d5c244f1d286d521fd45a51a17a9fb320c3f3539acd8255d30"
     },
     {
       "file": "runtime/frames/choices-format.ts",
-      "sha256": "35a4f9677e0fad8997d43bce59fbcffefc87e05627faf5ca711383895a43f5a9"
+      "sha256": "f2b601c6a94263e722c5074e39635973af3fe671e26c56fa721b678113156276"
     },
     {
       "file": "runtime/frames/choices-read.ts",
-      "sha256": "220d8b35e6d1cdb0048dc2760d1217a4522767658ac478d313f1242ec2dad572"
+      "sha256": "21d57f7b00b375a682716a41daee5d821c96883e7050ecd613dfe8d7a6b4f5a1"
     },
     {
       "file": "runtime/frames/choices.ts",
@@ -647,7 +647,7 @@
     },
     {
       "file": "runtime/frames/compile.ts",
-      "sha256": "429f7943f6e73bf6ab0e6c6eaaa721ba4a8c1adfbfcf723152f831d4e7a805fb"
+      "sha256": "b8abf44b335834b968361918751974f263c9d27abb739ab1acb0e71935975756"
     },
     {
       "file": "runtime/frames/draft.ts",
@@ -667,7 +667,7 @@
     },
     {
       "file": "runtime/frames/engine.ts",
-      "sha256": "26fdec7f9c576b751962bbd1ddfea95c01deaefad17e719591509bca3a98d1e5"
+      "sha256": "1096cd1756951e90dfd9c3615f182e11d5100ff8bc1330760691e33a56f6bcaa"
     },
     {
       "file": "runtime/frames/export.ts",
@@ -702,12 +702,20 @@
       "sha256": "3bade7e17d852518f24a2e31489d5bd91efd1b4d58ff4d04250da3dd373757a1"
     },
     {
+      "file": "runtime/frames/frame-app.ts",
+      "sha256": "737a241fd5dafc6649e7cf72463edc494a0b23efe60f17d7f6fbe6915314a9ae"
+    },
+    {
+      "file": "runtime/frames/frame-name.ts",
+      "sha256": "52543fcb2a89cbfb84785e8a0de04bd028464f6e61c1a8227e6f441eca56e404"
+    },
+    {
       "file": "runtime/frames/frame-store.ts",
-      "sha256": "d02593ec37ecfe68d3e6a0e0b9d7b2a992e995d62e6a72e50e8a5f2429b88982"
+      "sha256": "2c4a50d159f6c926ddcf498bd12a879c09ccbdbee140f69782d8c18f562fa6a4"
     },
     {
       "file": "runtime/frames/frame.ts",
-      "sha256": "6cff2871131f0325e5c434a8b4ec3f8747417be82dba63a578077c12f1c87387"
+      "sha256": "b484d535a3e8dff92af33e1d6fa28fef86deb5a1dd12cbd45811e0a828726498"
     },
     {
       "file": "runtime/frames/handback-words.ts",
@@ -743,7 +751,7 @@
     },
     {
       "file": "runtime/frames/kit.ts",
-      "sha256": "0cd323e8b58ac9540f44fcbf98ef89cbdeeda78e201ff66654b9527ebd9aa667"
+      "sha256": "291dec2a2e71ee222f1fde504952038356bef0138d11d554e3f6ef1ca5821c49"
     },
     {
       "file": "runtime/frames/live-read.ts",
@@ -755,7 +763,7 @@
     },
     {
       "file": "runtime/frames/live.ts",
-      "sha256": "187eb695987c79381b0e1850f2cacc620110f9e8f050a168fe023ced2e3c30a0"
+      "sha256": "daf30e9f778fe1da2fd503022a710f15fb8a508ebe5b9d57a2f8e0f121637bc7"
     },
     {
       "file": "runtime/frames/marks.ts",
@@ -763,7 +771,7 @@
     },
     {
       "file": "runtime/frames/page-parts.ts",
-      "sha256": "0bda73666758baa8092c3d9e0939e31ecd8c3cd7041bf31d46c25f254ec35da4"
+      "sha256": "1558481dfc20497fc432af78cb2c9666380dd0ed20492e09b6aa2980c56d3575"
     },
     {
       "file": "runtime/frames/parts-format.ts",
@@ -811,7 +819,7 @@
     },
     {
       "file": "runtime/frames/taste.ts",
-      "sha256": "14d93e252997ac0db2f4dc22eab6ff716412cdbfd9a77e1dc023c54f537ed21e"
+      "sha256": "6ad49da09e9144942be31bf797276f31bc9e0d0dab0ab6d9e9903bb26a721e87"
     },
     {
       "file": "runtime/frames/today.ts",
@@ -827,7 +835,7 @@
     },
     {
       "file": "runtime/frames/types-check.ts",
-      "sha256": "41971156433f43860f9d522c52bcb24996d9dd3eeb838a1d8a10de10ab81cb7a"
+      "sha256": "63093271aca7ec41ed6dd0497516b99b9d3fb74d6630a6c0005829d78a15c7d9"
     },
     {
       "file": "runtime/frames/use-proof.ts",
@@ -939,7 +947,7 @@
     },
     {
       "file": "runtime/mcp-stdio.ts",
-      "sha256": "4c2e82f9a659e735815513371c2a27647b5da8d91d17a74be6a56441c3d881a0"
+      "sha256": "5cc29b132f1cd5964cdc36b6b5bf4be5014bca57c733ff6613466ee3907692e7"
     },
     {
       "file": "runtime/modules.ts",
@@ -951,7 +959,7 @@
     },
     {
       "file": "runtime/page-index.ts",
-      "sha256": "20926aa388cb5a01cb7b4119212d35bfb2908a401548c420db768dd598b081cf"
+      "sha256": "07ad07076d3d286e2566ccb01372d8684056c56a3ac39020552c48452ba7d52d"
     },
     {
       "file": "runtime/page-words.ts",
@@ -1011,7 +1019,7 @@
     },
     {
       "file": "runtime/platform/project-path.ts",
-      "sha256": "448b1cb0c05e94fcbb2f46964cc11edbf74f462d27dacd4a52eb7b8dfad505ec"
+      "sha256": "25f4f481eeb3b746876e8ee515b03b59c075b44b0806d7eed8315111272e6308"
     },
     {
       "file": "runtime/platform/record.ts",
@@ -1035,7 +1043,7 @@
     },
     {
       "file": "runtime/plugin-usage.ts",
-      "sha256": "889deefc79f9cb82beb4b1b235334a2dc66354fb494ea02a462b5c27600104c7"
+      "sha256": "fd75d894a10c81504004fc26c2528a3ac095fee56b643d180a6b9fb9dd1951d7"
     },
     {
       "file": "runtime/posthog-ingest.ts",
@@ -1051,7 +1059,7 @@
     },
     {
       "file": "runtime/recordings.ts",
-      "sha256": "7c03f74f3070c6b8c939fdf30e5105d273b9c0826dbb6392bdc0c25a637b047d"
+      "sha256": "7135db0b9b6fb35ad6bcd292b267149193dfa38a53848abe534cd9d99b45f108"
     },
     {
       "file": "runtime/release-gate.ts",
@@ -1207,7 +1215,7 @@
     },
     {
       "file": "runtime/system.ts",
-      "sha256": "b67a311f5918fee9c96cc64c298e4f2ce20efb77b3bd720ce5345dc7ec2ba2d6"
+      "sha256": "25a6f04887f38176742dc0033d47eb6229bb9a8d2b866c2720240f6b3bcc7ec5"
     },
     {
       "file": "runtime/token-read.ts",
@@ -1255,7 +1263,7 @@
     },
     {
       "file": "scripts/build-contract-review-ui.mjs",
-      "sha256": "e370b4a5ca497fb2f347b9e11e77f80ec0cb04df6713b3ede769937d95e293a8"
+      "sha256": "12bcbee3bb66c84ecc5d929202221a3538cc2e7ec7af517baee90fe9cdf24be7"
     },
     {
       "file": "scripts/build-drift.mjs",
@@ -1267,7 +1275,7 @@
     },
     {
       "file": "scripts/check-engine-boundary.mjs",
-      "sha256": "3adbaae0b3e94d982d0abe0060f7a3ebe35d98dd5166b52b5789b5fa3fabf434"
+      "sha256": "9d445eaf9668a0cf4add432675041d72843b549e11a2ca45e3775d7d1f3565b7"
     },
     {
       "file": "scripts/check-versions.mjs",
@@ -1287,7 +1295,7 @@
     },
     {
       "file": "shell/keys.ts",
-      "sha256": "4aa5fc2f7a1de23f63f78c2c6d4e10fa03abce1173bcaf9a52f2b55b0800aa68"
+      "sha256": "e58606cebb0f6d4092a61c2bae34e4928bc0c7f173397b8bd8a07bdaf8e14094"
     },
     {
       "file": "src/AgentCursor.module.scss",
@@ -1335,19 +1343,19 @@
     },
     {
       "file": "src/frames/DrawingCard.module.scss",
-      "sha256": "85daabaca5933b93c7dcf835c00a5a38a1b4ad325d8eafabd47780a3fdddb942"
+      "sha256": "ae691594064338dc4acf6272ddc7889d286000fef12014c3bf48786922d3bee2"
     },
     {
       "file": "src/frames/DrawingCard.tsx",
-      "sha256": "674a7e61eaa5531497f56944570e9dd856e4402ab3918745e6a77cce01860ee8"
+      "sha256": "5ff5b39000da3520f34b963c62b98cee5002a05bfb77a5aa60fc680b7fc46ed0"
     },
     {
       "file": "src/frames/FrameTile.tsx",
-      "sha256": "bd5e00775f86aae5eb3d3a714f3aaa27ddc6e9b8138f5a8f4efa1f1e8580ebf7"
+      "sha256": "af44be8709dfbd16de8688effc41be1b2de1477b3c12a6fde0f8cfbe03493ed9"
     },
     {
       "file": "src/frames/FramesTable.module.scss",
-      "sha256": "729246a26dbb3487a79ccce668e77408a89618890e13321ab64994de0d182ba1"
+      "sha256": "9dc2564cdb650704bc465ad5628a6798a4e9d4b2c642aec00c0854dc23d4df39"
     },
     {
       "file": "src/frames/LiveDraw.tsx",
@@ -1411,7 +1419,7 @@
     },
     {
       "file": "src/markPieces.ts",
-      "sha256": "51c773a6e1b3ac0eaec88a81a8c29cf1b2f061b52ec84b9a890876fb2c3766ce"
+      "sha256": "df640d12a5afc2b1742dd47dc9ebb855998772f50414bb93dd5a0242e129264b"
     },
     {
       "file": "src/plainWords.ts",
@@ -1423,11 +1431,11 @@
     },
     {
       "file": "src/surfaces.scss",
-      "sha256": "c8146b07ae5fee7ee21ddaf76fc2ec525f0e81e2f50e233945afad48b3c87804"
+      "sha256": "8b7cc1f2b6e02e01cebcd349994eeb2bc0c6a6a4721842205b766b1b76d7eb4b"
     },
     {
       "file": "src/tokens.scss",
-      "sha256": "e4d72b966c5e6e793cd39a4b856deebe5ba584694f3d2a44fbb7ef795707e289"
+      "sha256": "8d2a8af7b2ff0a13c61c937504d0b4b1936b63dc8fea6a9dedcdd2a7f614b5c9"
     },
     {
       "file": "src/turnClock.tsx",
@@ -1467,7 +1475,7 @@
     },
     {
       "file": "src/ui/ZoomRows.tsx",
-      "sha256": "24583fdda5b83cb1e64fa6fc5dfda892f7358df0a1016cbdd4b0859f05eb74e9"
+      "sha256": "3510196181edc3421709e368b528f2702bf640267fe0149313f1d9d97a065717"
     },
     {
       "file": "src/ui/drawLight.ts",
@@ -1487,7 +1495,7 @@
     },
     {
       "file": "src/ui/markMotion.ts",
-      "sha256": "069c2437186a0a4f62c23a79bbeff5b770defe945700669a1f483a5e0e279a1f"
+      "sha256": "c2af8e8a0c3df10c4fc2477697b4725d7bc5177faab5af1ba70aabace0a626c5"
     },
     {
       "file": "tests/fixtures/proto10x/geometry.json",
@@ -1495,7 +1503,7 @@
     },
     {
       "file": "vendor/UI-PROVENANCE.json",
-      "sha256": "e812221fb771fa4779708d9c5dd09ce13e0ccbd475012c5738a436237c998faa"
+      "sha256": "7146d0067c4c566ca71b0e33b2ee0f17385fa80eaac872e10cad0164b3922914"
     },
     {
       "file": "vendor/review/dist/camera.mjs",
@@ -1775,7 +1783,7 @@
     },
     {
       "file": "vendor/ui/src/tokens/_kit.scss",
-      "sha256": "3fb4dee61cca7284d4c2451fee74a1801d6a303962563201a2c0a5145248bfbb"
+      "sha256": "ae3b7d83d86262b8e8d6fb19258d82224549556edaaf1c92b6733bbb7f05340e"
     },
     {
       "file": "vendor/ui/src/tokens/_measurements.generated.scss",
@@ -1802,6 +1810,30 @@
       "sha256": "868d56b805ea18ad6d362abefcfe5417872efd56b9d56f86f061c97d1fecacdd"
     },
     {
+      "file": "vendor/ui/src/tokens/kit/_bridge.scss",
+      "sha256": "2ceb9f5394a400813105f9e70857ce355c0a5896a55442ad6cff6e38558f5ec4"
+    },
+    {
+      "file": "vendor/ui/src/tokens/kit/_docs.scss",
+      "sha256": "f4e7afc0e1497b1b6b19dd028494a6e07ab75f86abf140b13a4673a7a2db9278"
+    },
+    {
+      "file": "vendor/ui/src/tokens/kit/_editorial.scss",
+      "sha256": "383690cbf1042158c5c51f9a95866384e860e74af4b168e29aed64d68047de37"
+    },
+    {
+      "file": "vendor/ui/src/tokens/kit/_recipes.scss",
+      "sha256": "f44882199b6625096c90f6ca2a06ea53479ba8d38c3d8d153645c7626ce0bd8e"
+    },
+    {
+      "file": "vendor/ui/src/tokens/kit/_roles.scss",
+      "sha256": "09fdd5df4aaa1753ea69e0ed71eeda4ed4fc67d5af9b8eede4fe528ed510d79c"
+    },
+    {
+      "file": "vendor/ui/src/tokens/kit/_scale.scss",
+      "sha256": "e5e6782d772adea0ab25b765285958cf5b221a18dbaae022a68b9072593f8e40"
+    },
+    {
       "file": "vendor/ui/src/utils/aria.ts",
       "sha256": "65c40759ff996709e943b379269122af2d0d77b35c7b4fc2d8e820acfa2839b5"
     },
@@ -1814,20 +1846,24 @@
       "sha256": "eb580588d73c0e6d038f13570b7534bd80fe03959e69b6e6fe8ff927256ac140"
     },
     {
+      "file": "vendor/ui/src/utils/glass-lens-pointer.ts",
+      "sha256": "ae907e670c411b55324ac14431a43685d3e8ee8729f5672eb4b2daea6775e1fd"
+    },
+    {
       "file": "vendor/ui/src/utils/native-button.ts",
       "sha256": "08ad500e495c92ea9ee61006412e804a6441ad60be1750207a493a33c0c612ec"
     }
   ],
   "contractReview": {
     "schema": "fragments-contract-review-ui-build/1",
-    "bytes": 1061223,
-    "sha256": "f034ca750d90c794cebcacc3cf5019482848e0766593fe0a47db2e2c869bcc8b",
+    "bytes": 643875,
+    "sha256": "dcc9e75de5dfbd5f68e12211c33b16c8aa34394053c4e795b3c868da4a972559",
     "sass": "dart-sass\t1.97.3\t(Sass Compiler)\t[Dart]\ndart2js\t3.10.7\t(Dart Compiler)\t[Dart]"
   },
   "framesCanvas": {
     "schema": "fragments-contract-review-ui-build/1",
-    "bytes": 1395916,
-    "sha256": "02f243a6fdca64f4b8e467d095c5c84cc9f3ce37526199f4d98adfd0161cd7ca",
+    "bytes": 978085,
+    "sha256": "91d05cb8b4829ab2b7c547c370c1ea290213aba0686250be79e8b62d33739566",
     "sass": "dart-sass\t1.97.3\t(Sass Compiler)\t[Dart]\ndart2js\t3.10.7\t(Dart Compiler)\t[Dart]"
   }
 }

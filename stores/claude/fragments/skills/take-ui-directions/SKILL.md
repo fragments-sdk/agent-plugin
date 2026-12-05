@@ -24,4 +24,4 @@ Draw directions as frames first (`make-frames`: `frame_from_page` for Today, the
 
 `take` and `use` require the Fragments app open on this computer. If it is closed or the project is not open there, relay the refusal and stop (offer to open Fragments or edit directly). Never open, start, or drive the app yourself, and never build directions yourself in place of the app.
 
-If `take` and `use` are not in this session, say so plainly in one line. They load in local MCP hosts (Claude Code, Codex, Cursor, Antigravity) and require the Fragments app open on the project (`usefragments.com/download`).
+If `take` and `use` are not in this session, say so plainly in one line. They load in local MCP hosts (Claude Code, Codex, Cursor, Antigravity) and require the Fragments app open on the project (https://usefragments.com/download?utm_source=plugin).
