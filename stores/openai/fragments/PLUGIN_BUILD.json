@@ -1,23 +1,23 @@
 {
   "schema": "fragments-local-plugin/1",
   "name": "fragments",
-  "version": "1.9.0",
+  "version": "1.9.1",
   "package": "@usefragments/check",
   "packageVersion": "0.1.0",
-  "engineBuild": "9e50d41cce31284784008cd2d7c452c45ec16c9fcd0984213257cde5dd09ea2f",
-  "packageBuildSha256": "eb3b250ca544af11b79fd40ec009e8f20cffba2b472d9addd949cc94160a13fe",
+  "engineBuild": "85ff05f3116f7a2138031bb61a3b3a6f0c63b47fe74cfc23a022f0ac57d15203",
+  "packageBuildSha256": "e7a04b6482ffbb9a15a4d0ef973ef1fed3c3e84b28e868c4f68a236d2c59cf23",
   "generatorSha256": "f1e4150690981b27fd97e025296f2a706fa8b5e101aea1cd99084ee470a1fe10",
-  "contentHash": "769786061a62e7dfd1b5adc5d435273dc4af8839127b1a70885721fee0b9e76c",
+  "contentHash": "fc91f6e41da2c26decc73e87eba3bb209a27a3e7d89978ba70d76ea36761fafc",
   "files": {
-    ".codex-plugin/plugin.json": "cf6f2da6a1142d47bd7871ab562f4c6c4eb6ffdba2761e2ab6128e9f932eea15",
+    ".codex-plugin/plugin.json": "fcfd9a5a793c2c84c98102ac0ba4b325602f23868d8c1b8975b1ee03d96cbedb",
     "LICENSE": "54317b9152e35b682d1c953a375d0a2c84ff7531740c6a5fdb4e6c7ac4bd183f",
     "README.md": "38adac41b3c71b368f3000452fa18bf93e96370c43547338442e5d2f5280dec0",
     "THIRD_PARTY_NOTICES.txt": "52b83f815719176f5df8ffe8433da463f493a5e748935807d6ff12e72bb2321c",
     "assets/icon.svg": "7480426ad5f16bccaf9248c2e84f8c9ee388dc0f6a20d1f93b4a50a10e76a82a",
     "assets/logo.png": "03e5db8cef7ee18db4037f1073960432320c499d65ea255b9686496786a66fb0",
     "skills/check-react-ui/SKILL.md": "e815d02192895e4f576e18fb2d6d04ec50940b218a1517f2332dafbde8a155b0",
-    "skills/check-react-ui/scripts/BUILD.json": "eb3b250ca544af11b79fd40ec009e8f20cffba2b472d9addd949cc94160a13fe",
-    "skills/check-react-ui/scripts/cli.cjs": "a47994584931d956474e97a034d6c6b14b7871ffd6fa14f2228e28c5e60c4400",
+    "skills/check-react-ui/scripts/BUILD.json": "e7a04b6482ffbb9a15a4d0ef973ef1fed3c3e84b28e868c4f68a236d2c59cf23",
+    "skills/check-react-ui/scripts/cli.cjs": "a86cd5455a936dbaa84638662896b16fe095e1863b42cfaddc2474f7e2963bdf",
     "skills/check-react-ui/scripts/typescript.cjs": "f3cf3676de34d368ac61736a72809bad5345cf7b983659346098d1b0be9848ee"
   }
 }
