@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.9.1
+
+- **Usage counts now go through our own address, usefragments.com.** It passes them on to PostHog. Before, they went straight to PostHog's own address, which some networks and DNS blockers stop. Nothing new is sent. The same ways to turn counts off still work: tell your agent no via `usage`, use What's sent on the Fragments sign-in screen or Share usage in the app's Settings, or set `DO_NOT_TRACK=1` or `FRAGMENTS_TELEMETRY=0`.
+
 ## 1.9.0
 
 - **Usage counts are now on by default.** Version 1.8.0 asked first and 1.9.0 does not. Counting starts with the plugin's first tool call, and the first successful result tells you once what is sent: when the plugin starts, which tools ran, whether each worked, a rough duration, how many frames a draw made, when an agent turn that used it ends and that it was used that day, with the plugin version, your OS family, your agent app and a random install id; never names, paths, code or text. Turn them off any time by telling your agent no (via `usage`), using What's sent on the Fragments sign-in screen before sign-in, or Share usage in the app's Settings, or setting `DO_NOT_TRACK=1` or `FRAGMENTS_TELEMETRY=0`. The README's privacy section is updated to match.

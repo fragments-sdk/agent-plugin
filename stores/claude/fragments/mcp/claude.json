@@ -5,7 +5,7 @@
       "args": [
         "${CLAUDE_PLUGIN_ROOT}/assets/launch.cjs",
         "--receipt-sha256",
-        "46ecc40f3c681a0085e06b141210f73f6ec291d5f1c5d8dfd58f2e8a3dbc92df"
+        "22113864102cac343bb7fc9c32f06be1c93e8ecac428d0592dff4ea47ddc9888"
       ]
     }
   }

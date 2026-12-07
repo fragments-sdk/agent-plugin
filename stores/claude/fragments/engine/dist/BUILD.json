@@ -2,7 +2,7 @@
   "schema": "fragments-check-build/1",
   "name": "@usefragments/check",
   "version": "0.1.0",
-  "engineBuild": "9e50d41cce31284784008cd2d7c452c45ec16c9fcd0984213257cde5dd09ea2f",
+  "engineBuild": "85ff05f3116f7a2138031bb61a3b3a6f0c63b47fe74cfc23a022f0ac57d15203",
   "typescript": "5.7.3",
   "mcpSdk": "1.32.1",
   "buildTools": {
@@ -30,9 +30,9 @@
     "dist/camera.cjs": "61bd687f926fcc9d505060a68fadb626114774d2dd3c74980829eb5e3f0928c3",
     "dist/canary-font.LICENSE": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
     "dist/canary.woff2": "3ef9f256750f0126d91e40ac3d940aae61454d05ce7598e84912971bf4adf2e3",
-    "dist/cli.cjs": "a47994584931d956474e97a034d6c6b14b7871ffd6fa14f2228e28c5e60c4400",
-    "dist/drift.cjs": "9624017396576453b9144453a44e26d135c473d6521ce72861a73f63d9bee92a",
-    "dist/index.cjs": "30c4e7a9b4aaa1f75d91f4d681716129f81e5268b29c482109758f0554efcba9",
+    "dist/cli.cjs": "a86cd5455a936dbaa84638662896b16fe095e1863b42cfaddc2474f7e2963bdf",
+    "dist/drift.cjs": "a8d695cf161e3914f4a23efec843232267c7a861e7deed96cc8cb2b2c89408e1",
+    "dist/index.cjs": "4ae5ee2ea49f97ba2bd4c96141a47585cf743848bb005f526eb0fb6f0994950d",
     "dist/typescript.cjs": "f3cf3676de34d368ac61736a72809bad5345cf7b983659346098d1b0be9848ee",
     "package.json": "c43a70e7db4533ce708974ca0989844ea416e68e4e0575110194c3c06003217e"
   },
@@ -42,11 +42,11 @@
   "bundles": {
     "index.cjs": {
       "bytes": 4033823,
-      "sha256": "30c4e7a9b4aaa1f75d91f4d681716129f81e5268b29c482109758f0554efcba9"
+      "sha256": "4ae5ee2ea49f97ba2bd4c96141a47585cf743848bb005f526eb0fb6f0994950d"
     },
     "cli.cjs": {
-      "bytes": 3711954,
-      "sha256": "a47994584931d956474e97a034d6c6b14b7871ffd6fa14f2228e28c5e60c4400"
+      "bytes": 3712073,
+      "sha256": "a86cd5455a936dbaa84638662896b16fe095e1863b42cfaddc2474f7e2963bdf"
     },
     "typescript.cjs": {
       "bytes": 3534003,
@@ -58,7 +58,7 @@
     },
     "drift.cjs": {
       "bytes": 4047087,
-      "sha256": "9624017396576453b9144453a44e26d135c473d6521ce72861a73f63d9bee92a"
+      "sha256": "a8d695cf161e3914f4a23efec843232267c7a861e7deed96cc8cb2b2c89408e1"
     }
   },
   "packages": [
@@ -599,7 +599,7 @@
     },
     {
       "file": "runtime/edits.ts",
-      "sha256": "f666648471569163eb651190fa110c3903557cec9480854f31f41e66447fe652"
+      "sha256": "0044550d9d99afc0b4a55d8ecdc78147081b4a0d239dcb81085644e54dd42c53"
     },
     {
       "file": "runtime/foundations.ts",
@@ -991,7 +991,7 @@
     },
     {
       "file": "runtime/platform/exec.ts",
-      "sha256": "6c533c0b034b62d77bb18cbc2eaccd075ca83e4177e9008720ce83444d25c157"
+      "sha256": "7eef69d64c4f9203c50cd019fbada71562e7c79d3c50107796e53d261a585060"
     },
     {
       "file": "runtime/platform/files.ts",
@@ -1047,7 +1047,7 @@
     },
     {
       "file": "runtime/posthog-ingest.ts",
-      "sha256": "883796aaabbcae27ed7e5432433f77b44750a56a1260fb78a95eafdeb7136d19"
+      "sha256": "f2be36b3c2561f595d65c3d57d6ca24c831ba30bd65a8239c6b30b044ff9fccc"
     },
     {
       "file": "runtime/react-router.ts",
@@ -1275,7 +1275,7 @@
     },
     {
       "file": "scripts/check-engine-boundary.mjs",
-      "sha256": "9d445eaf9668a0cf4add432675041d72843b549e11a2ca45e3775d7d1f3565b7"
+      "sha256": "292a6585ef7c35963b502996061602693da84b480bf4a445e6ababb042ad7c15"
     },
     {
       "file": "scripts/check-versions.mjs",
@@ -1303,7 +1303,7 @@
     },
     {
       "file": "src/AgentCursor.tsx",
-      "sha256": "68abacbd4f69491ea06c09adbd091c3747f655bd32718741dc9fc0f565fb08c0"
+      "sha256": "50259501570e96a4c8123262a97e265f381239c10b92a6987720b44ee1cfec51"
     },
     {
       "file": "src/AgentCursors.module.scss",
@@ -1862,8 +1862,8 @@
   },
   "framesCanvas": {
     "schema": "fragments-contract-review-ui-build/1",
-    "bytes": 978085,
-    "sha256": "91d05cb8b4829ab2b7c547c370c1ea290213aba0686250be79e8b62d33739566",
+    "bytes": 978097,
+    "sha256": "b977652f9269ea37117902fefeb25b4d4751266ed6fa5e8774885b7072b23bd2",
     "sass": "dart-sass\t1.97.3\t(Sass Compiler)\t[Dart]\ndart2js\t3.10.7\t(Dart Compiler)\t[Dart]"
   }
 }
