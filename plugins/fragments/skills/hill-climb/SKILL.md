@@ -1,40 +1,39 @@
 ---
 name: hill-climb
-description: Climb a frame (or a built page) to a set score, 9 out of 10 by default, with a fresh reviewer who scores it beside named references, ranks the fixes and sketches them, round after round, each round a new frame. Use when the person asks to "hill climb", "get this to a 9", "push this further", "make it a 10", or keeps saying a design is not there yet.
+description: Iteratively push a frame or page to a target score (default 9/10) using a fresh skeptical reviewer who scores against named references, ranks fixes, and sketches each round as a new frame.
 ---
 
-A climb is rounds of score, fix, and rescore held by a fresh reviewer who did not draw the work. Run it on frames (`make-frames`) so every round stays beside the last on the canvas and nothing lands in the project until the person picks. The score is always the reviewer's, never your own.
+Hill-climb on frames (`make-frames`) so each round sits beside the last and nothing edits the project until picked. The score is always the fresh reviewer's, never yours.
 
 ## Before round 1
 
-1. Picture where it lives: `frame_from_page` for the current page and surrounding surface (shell, neighboring layout). Pass `pictures: "medium"` on desktop frames so previews read clearly.
-2. Write the bar in one short list: the person's words, taste rules (surfaces, sizes, corners, motion), and any project principles (`design_system { query: "principles" }`). Use targeted `design_system { query }` calls to pull exact tokens and components. The person's word wins over every reference.
-3. Name 3 to 5 best-in-class references for this kind of screen (preferring any the person named).
+1. Capture current context via `frame_from_page` (use `pictures: "medium"` on desktop frames).
+2. Write a tight bar: the person's words, taste constraints, and project principles (`design_system { query: "principles" }`) plus targeted `design_system { query }` lookups. The person's word overrides every reference.
+3. Name 3–5 best-in-class references (prefer any the person named).
 
 ## The reviewer
 
-Start one fresh subagent (never a fork: it must not inherit your rationale). Give it:
-
-- the frame's `.png` and `.see.png` from `frame_see`, the surrounding surface pictures, and the frame source;
+Spawn one fresh subagent (never a fork) with:
+- the frame `.png` + `.see.png` from `frame_see`, surrounding captures, and frame source;
 - the bar and named references;
-- required output: a score out of 10 with one line for why it is not higher; ranked fixes by expected point gain; a concrete sketch for each fix (JSX, CSS, or ASCII box layout, never prose alone); and anything to cut.
+- required output: score `/10`, one-line gap to 10, fixes ranked by point gain, a concrete sketch per fix (JSX/CSS/ASCII, never prose alone), and cuts.
 
-Instruct it to score skeptically as the person would. Keep that same reviewer across all rounds (via follow-up messages) so scores stay on one scale. If a score rises without a visible picture change, ask which fix earned the points.
+Keep that same reviewer via follow-up messages across rounds so scores share one scale. Challenge any score jump without a visible change.
 
 ## Each round
 
-1. Apply the highest-leverage fixes to a new copy (`frame { from }` with edits, or `frame` for a redraw). Name each round (`"Sign in · round 3"`) so the person can step back.
-2. Clear the frame's own judge rows before sending to the reviewer: read all rows in one call with `frame_see { set, id, judge: true, all: true }` and fix in place with `frame_edit` (use `all: true` on find/replace edits for repeated patterns). Judge rows are the floor, not the score. Never pass an `unverified` frame as clean; after two retries, mark it `"not checked"` honestly.
-3. Send the reviewer the new pictures and change list for rescoring.
-4. Stop when the target score is met, after 5 rounds, or when two consecutive rounds gain under 0.5 points: state in one line what holds it below target and ask the person.
+1. Apply top fixes to a new copy (`frame { from }` or redraw), named by round (e.g. `"Sign in · round 3"`).
+2. Clear judge rows before rescoring: `frame_see { set, id, judge: true, all: true }` and fix in place via `frame_edit` (`all: true` for repeats). Never treat `unverified` as clean; after two retries, label `"not checked"`.
+3. Send new pictures and change list to the reviewer.
+4. Stop at target score, round 5, or two rounds gaining `<0.5` points; state the remaining blocker in one line and ask the person.
 
-When a fix requires a missing token, component, or asset, flag it beside the frame rather than inventing a one-off value.
+Flag missing tokens/components/assets beside the frame instead of inventing one-offs.
 
 ## Content and motion
 
-- **Real content only:** use the project's real names, copy, assets, and demo data; never grey blocks or placeholder text.
-- **Motion:** climb the finished still first, then climb motion as its own frame using the project's duration/easing tokens and a `prefers-reduced-motion` still state. Render paused keyframes at fixed intervals (e.g. every 0.5 s) into one contact sheet and have the reviewer score ordering and payoff hold.
+- **Real content only:** use real project copy, names, assets, and demo data; no grey blocks or placeholders.
+- **Motion:** climb the still first, then a motion frame using project duration/easing tokens + `prefers-reduced-motion` still state; score a fixed-interval keyframe contact sheet.
 
 ## Finishing
 
-Ask the person which round to build by name, sharing the reviewer's final score, one-line gap to 10, reviewer model, and round count. Offer `frame_page { set }` if they want an offline review file, or run `frame_use { set }` on their pick.
+Ask which round to build by name with final score, one-line gap to 10, reviewer model, and round count. Offer `frame_page { set }` for an offline file, or run `frame_use { set }` on their pick.

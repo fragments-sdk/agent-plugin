@@ -1,27 +1,28 @@
 ---
 name: take-ui-directions
-description: Try 2 to 3 directions of a UI change in the running Fragments app before choosing one, each built as real code in its own copy of the app and pictured, then use the one the person picks as one change with Undo. Use when a UI change has more than one good answer.
+description: Build 2–4 real-code UI directions in isolated copies via the open Fragments app, picture each beside Today, and apply the chosen direction with Undo.
 ---
 
-Use `take` when a UI change has more than one strong direction (layout, flow, hierarchy, control). Start with 2 to 3 directions, never one. For changes with one clear answer (typos, contract colour fixes, bugs), edit directly.
+Use `take` when a UI change has multiple strong directions (2–4 directions, never 1). Edit directly for changes with one obvious answer.
 
-Draw directions as frames first (`make-frames`: `frame_from_page` for Today, then the directions in one `frame` call). Frames first; take is only for what a frame cannot show: data loaded or saved, a submit, routing or a flow across pages, a sign-in or live data, or a page frame_from_page answers "Picture only; no frame". Say why in one line when you take.
+Draw directions as frames first (`make-frames`: capture Today once with `frame_from_page`, then fan out directions in one `frame` call with `from` + `{ selector | part, jsx, mode? }` real-component slot edits — `mode`: `"replace"` default, `"append"`, or `"prepend"` — or `frame_stream` for a new page when a canvas is visible). Frames first; take is only for what a frame cannot show: data loaded or saved, a submit, routing or a flow across pages, a sign-in or live data, or a page frame_from_page answers "Picture only; no frame". Say why in one line when you take.
 
-## Define distinct axes
+Go straight to `take` (2–4 live-code directions) when the exploration depends on live hooks, stores, routing, multi-step keyboard, focus, resize, or drag behaviour, coupled app-shell layout, or real project components that fail to mount cleanly in an isolated frame after one attempt. Never fall back to fake HTML mockups.
 
-- Name each direction by the one axis it differs on in 2 to 4 plain words (`"One clear choice"`, `"Dense table"`, `"Steps in a row"`). Two directions on the same axis are one direction; pull axes apart.
-- In `words`, specify what changes on that axis and what stays fixed. Pass the person's words in `ask` and set `page` when scoped to one page.
+## Distinct axes
 
-## Run, wait, inspect, apply
+- Name each `axis` in 2–4 plain words (`"One clear choice"`, `"Dense table"`, `"Steps in a row"`). Pull axes apart so no two directions overlap.
+- In `words`, state what changes and what stays fixed; pass the user's `ask` and target `page` if scoped.
 
-1. `take` returns the `run` name, direction letters (`A`, `B`, `C`), finish time, and `checkAgainSeconds`. Nothing in the project changes yet. Always pass `run` to `take_state` and `use`.
-2. Wait `checkAgainSeconds` before calling `take_state`, and between reads (never poll in a tight loop). `take_state` returns each direction's state, verdict, and PNG path beside Today.
-3. Never call `use` before judging from pictures. Open each ready PNG whole with your image reader and compare against Today and the ask. Summarize each direction in one line, recommend one with rationale, and let the person choose when present.
-4. Apply the chosen letter with `use { run, direction }` (lands as one change with Undo); `use_undo { run }` reverts cleanly if needed.
-5. Each take is one bounded round. If no direction fits, explain why in one line and start a sharper take rather than hand-editing a direction.
+## Run, inspect, apply
 
-## Requirements and limits
+1. `take` returns `run`, letters (`A`, `B`, `C`), finish time, and `checkAgainSeconds` without touching the project. Pass `run` to `take_state` and `use`.
+2. Wait `checkAgainSeconds` between `take_state` calls (never tight-poll).
+3. Open every ready PNG whole and compare against Today and `ask` before ever calling `use`. Summarize each in one line, recommend one, and let the person pick.
+4. Apply via `use { run, direction }` (one change with Undo; `use_undo { run }` reverts). If none fits, explain why and start a sharper take instead of hand-editing.
 
-`take` and `use` require the Fragments app open on this computer. If it is closed or the project is not open there, relay the refusal and stop (offer to open Fragments or edit directly). Never open, start, or drive the app yourself, and never build directions yourself in place of the app.
+## Limits
 
-If `take` and `use` are not in this session, say so plainly in one line. They load in local MCP hosts (Claude Code, Codex, Cursor, Antigravity) and require the Fragments app open on the project (https://usefragments.com/download?utm_source=plugin).
+Requires the Fragments app open on this project. If closed, relay the refusal and stop; never launch/drive the app or build directions yourself.
+
+If `take` and `use` are absent, say so in one line (they load in local MCP hosts: Claude Code, Codex, Cursor, Antigravity, and require Fragments at https://usefragments.com/download?utm_source=plugin).

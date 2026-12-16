@@ -1,0 +1,83 @@
+{
+  "schema": "fragments-carried-esbuild/1",
+  "version": "0.25.12",
+  "wasm": {
+    "files": [
+      {
+        "file": "LICENSE.md",
+        "gz": "wasm/LICENSE.md.gz",
+        "size": 1069,
+        "sha256": "b40ec5baec7bb34fa5b1c09521fa3cd52d5fad7adafed74932a2010d3612a681"
+      },
+      {
+        "file": "bin/esbuild",
+        "gz": "wasm/bin/esbuild.gz",
+        "size": 3504,
+        "sha256": "b3cdaf234fd51a7908b2ffc4a84b3baa466656ccb2586498de4cc2f77b6f1e1e",
+        "exec": true
+      },
+      {
+        "file": "esbuild.wasm",
+        "gz": "wasm/esbuild.wasm.gz",
+        "size": 12332677,
+        "sha256": "92c182cd141115f33ad08ad1d29b38f00f6292d38c3fe7ef85c11775407b54fb"
+      },
+      {
+        "file": "lib/main.js",
+        "gz": "wasm/lib/main.js.gz",
+        "size": 80495,
+        "sha256": "18b154677d0965c21748afe9b5f56fb11a664a9a6e21dd5fd5ecf9791384e700"
+      },
+      {
+        "file": "package.json",
+        "gz": "wasm/package.json.gz",
+        "size": 426,
+        "sha256": "e12121cea45a15628447142367000a2016477d0d2113f1e15b192ad1553b6ad7"
+      },
+      {
+        "file": "wasm_exec.js",
+        "gz": "wasm/wasm_exec.js.gz",
+        "size": 16687,
+        "sha256": "45ce9dfe7211247544ab6f4268eb8cb5b6f3d5ae602dc3b51447b7eada99c229"
+      },
+      {
+        "file": "wasm_exec_node.js",
+        "gz": "wasm/wasm_exec_node.js.gz",
+        "size": 1151,
+        "sha256": "c91e20cf70dc4ab76b633f392676e9f1b22d849ba5fca4f80422391705a26638"
+      }
+    ]
+  },
+  "native": {
+    "darwin-arm64": {
+      "bin": "bin/esbuild",
+      "files": [
+        {
+          "file": "LICENSE.md",
+          "gz": "native/LICENSE.md.gz",
+          "size": 1069,
+          "sha256": "b40ec5baec7bb34fa5b1c09521fa3cd52d5fad7adafed74932a2010d3612a681"
+        },
+        {
+          "file": "lib/main.js",
+          "gz": "native/lib/main.js.gz",
+          "size": 88706,
+          "sha256": "0d1241812c443111d39475dfc66836003e9ef8b87e54d990dd67df29d20010e1"
+        },
+        {
+          "file": "package.json",
+          "gz": "native/package.json.gz",
+          "size": 1490,
+          "sha256": "cb7d5b1fe478f8cbaae566a86031b6fdf5f7d444354f35d1cb3cba9adf6d2935"
+        },
+        {
+          "file": "bin/esbuild",
+          "gz": "native/darwin-arm64/bin/esbuild.gz",
+          "size": 9895344,
+          "sha256": "484df945f46894d3077cb794c36846ea01280740807577999196d6df4498058c",
+          "exec": true
+        }
+      ]
+    }
+  }
+}
