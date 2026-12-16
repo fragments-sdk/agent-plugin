@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "hooks": {
+    "afterFileEdit": [
+      {
+        "command": "node \"${CURSOR_PLUGIN_ROOT}/assets/launch.cjs\" --hook post --receipt-sha256 e39ec24039d2e6fc84fb3de614fed774c2c9d2c2428d2148f0ffd2f937da1b58",
+        "timeout": 60
+      }
+    ],
+    "stop": [
+      {
+        "command": "node \"${CURSOR_PLUGIN_ROOT}/assets/launch.cjs\" --hook stop --receipt-sha256 e39ec24039d2e6fc84fb3de614fed774c2c9d2c2428d2148f0ffd2f937da1b58",
+        "timeout": 120
+      }
+    ]
+  }
+}

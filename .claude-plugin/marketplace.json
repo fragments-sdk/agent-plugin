@@ -5,7 +5,7 @@
     "url": "https://usefragments.com"
   },
   "metadata": {
-    "description": "The Fragments agent plugin for Claude Code and Codex"
+    "description": "The Fragments agent plugin for Claude Code, Codex and Cursor"
   },
   "plugins": [
     {

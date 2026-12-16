@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.10.0
+
+Ask your agent to turn a design into a reusable React component, then try it in several frames. In supported chats, you can follow the design in the Frames panel as each part arrives.
+
+- Change a component across a set of frames, or give one instance its own props, slot content and styles. Reset its style overrides without losing the content you supplied.
+- Capture a page once with `frame_from_page` and try several versions with `frame`. A JSX edit can replace a selected element or add a project component as its first or last child. The surrounding markup stays intact. If your components need a provider, supply it in `frames.setup.tsx`.
+- Frames can flag plain HTML controls in a design and suggest alternatives from your project’s component library.
+- Use `screen: "window"` to capture the active Fragments window for the open project. If the project or view changes during capture, the request stops.
+- If a supported host requests a panel and it stays hidden, your agent can request a read-only preview in a compatible chat’s built-in browser. The preview runs on your computer for up to 15 minutes.
+- Earlier details stay visible when the layout shifts. If you use reduced motion, the panel shows the latest draft without replaying the drawing.
+- On a wide canvas, use the minimap to find a frame by name in sets of eight or more. You can also select two frames to compare them.
+- In panels that can call tools, preview a saved design at desktop, tablet and phone sizes. Each preview renders at the requested dimensions. The read-only browser preview explains when it cannot request a new size.
+- Ask your agent to apply the same text or style change across several frame states. It checks each revision and match before writing. You can undo each frame separately.
+- Play a walkthrough in a narrow chat and follow each step on the canvas.
+- For HTML fragments, `frame_list` now reports each named part’s source line and opening-tag offsets. Your agent can edit one of two buttons with the same name without changing its neighbor.
+
 ## 1.9.1
 
 - **Usage counts now go through our own address, usefragments.com.** It passes them on to PostHog. Before, they went straight to PostHog's own address, which some networks and DNS blockers stop. Nothing new is sent. The same ways to turn counts off still work: tell your agent no via `usage`, use What's sent on the Fragments sign-in screen or Share usage in the app's Settings, or set `DO_NOT_TRACK=1` or `FRAGMENTS_TELEMETRY=0`.
