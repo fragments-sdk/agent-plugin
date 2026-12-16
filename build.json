@@ -3,25 +3,25 @@
   "public": true,
   "package": "@usefragments/check",
   "version": "0.1.0",
-  "engineBuild": "0e43437dd5b0cc6385946827d5862871df504aa4625ba16142e5b3012961a51a",
-  "pluginVersion": "1.10.0",
+  "engineBuild": "529c1b3648f6e68aca1c31594878463e66affdae1bd6af1871fffc8cdf479721",
+  "pluginVersion": "1.10.1",
   "marketplace": "fragments",
   "plugin": "fragments",
-  "packageBuildSha256": "5aad34fea949596e4b5adc2c2a6d4241090c307ea628978c1d9c430a5d2ff6ab",
-  "contentHash": "3fec33540a6999637c55c8a74365cef1f72db1b15bca60ba0d15208039477f16",
+  "packageBuildSha256": "7c70df333985ed0f3e142c098ec62cc6d4bb3bcff410adf09f2121ecee9684c5",
+  "contentHash": "a684a0bd3f761cd57bb354875ee669fc02d87ba1ee970028b77f373ca524e2cd",
   "receipts": {
-    "plugins/fragments": "e39ec24039d2e6fc84fb3de614fed774c2c9d2c2428d2148f0ffd2f937da1b58",
-    "stores/claude/fragments": "eb699137a873b699c73901be0e391a10e461195fd9c79da249c214d5bcf219c9",
-    "stores/openai/fragments": "1e1dd3f78831d93aa75873388ba43bd9f078c2fbc75ae02e1c6d2798a9368376"
+    "plugins/fragments": "4e436ce2a6eeee15dffc5fb883565eeb1a7c80de1f963d7ecbf8f0a1ceefd00b",
+    "stores/claude/fragments": "77cbe3bfd9828de70f605d143f423e68710855cec14d9f76603e5214582f6d98",
+    "stores/openai/fragments": "46dbfb31f7d7bd702ac35c47090af8c9afe9de46533d6ee266ffb1c940b9e314"
   },
   "artifacts": {
     "cli.cjs": {
-      "bytes": 2460918,
-      "sha256": "821aa4f570cd18ef50a6cf47f0ffe57b671ace693246af7892e3e4b733d90e9d"
+      "bytes": 2467622,
+      "sha256": "bf4261e08dd5a67481d9f24058e5fc0ad2ffd00b93f192cc9d69e1e723f0fa3e"
     },
     "commands.cjs": {
-      "bytes": 340338,
-      "sha256": "2848d72c3366b27e7bc5ba9bcfddbe4a1532eaeb3e3243477dcf180bef24710b"
+      "bytes": 340441,
+      "sha256": "7a3167e5aa3b92d0b483a1a41c9052939e12d9001fb4e4a4b45d7998188b0e3e"
     },
     "typescript.cjs": {
       "bytes": 3534003,
@@ -32,8 +32,8 @@
       "sha256": "61bd687f926fcc9d505060a68fadb626114774d2dd3c74980829eb5e3f0928c3"
     },
     "drift.cjs": {
-      "bytes": 4048870,
-      "sha256": "5365fc4d1df06f65ee0110c866deccd90cc04f68719cdd34fdb4b4927a8aca59"
+      "bytes": 4048982,
+      "sha256": "3e178fbb6b7c872dc4a489dbb688461ef3e3bd12a9f2e5d9f546768c588e2d6d"
     }
   },
   "folders": {

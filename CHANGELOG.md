@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.10.1
+
+- Repeated edits to React and SVG styles in Frames can reuse type checks when only compatible literal values change. Changes to the component structure still get a full check.
+- Frames refreshes type information when local declarations change and reuses recent results for repeated requests, including large frames.
+- Drawing a component in several frames does less repeated work when matching design tokens and preparing images.
+
 ## 1.10.0
 
 Ask your agent to turn a design into a reusable React component, then try it in several frames. In supported chats, you can follow the design in the Frames panel as each part arrives.
