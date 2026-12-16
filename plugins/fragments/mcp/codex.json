@@ -5,7 +5,7 @@
       "args": [
         "./assets/launch.cjs",
         "--receipt-sha256",
-        "e39ec24039d2e6fc84fb3de614fed774c2c9d2c2428d2148f0ffd2f937da1b58"
+        "4e436ce2a6eeee15dffc5fb883565eeb1a7c80de1f963d7ecbf8f0a1ceefd00b"
       ],
       "cwd": ".",
       "env_vars": [
